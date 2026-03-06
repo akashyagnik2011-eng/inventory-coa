@@ -1,0 +1,14 @@
+{
+  "short_name": "VCL Stock",
+  "name": "VCL Stock — Inventory Dashboard",
+  "description": "Chemical inventory management with PDF import",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any maskable" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#070B14",
+  "theme_color": "#070B14"
+}
